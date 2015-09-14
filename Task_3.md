@@ -12,9 +12,9 @@ https://www.jetbrains.com/idea/download/
 
 Для регистрации, в меню Help->Register.. введи эти данные:
 
-User name: BecomeJavaSenior
 
 <pre><code>
+User name: BecomeJavaSenior
 ===== LICENSE BEGIN =====
 1125188-26062015
 00001n4AiHxFKPDcveSm1jq6FcBqlN
