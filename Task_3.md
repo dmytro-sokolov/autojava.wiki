@@ -15,6 +15,7 @@ https://www.jetbrains.com/idea/download/
 
 <pre><code>
 User name: BecomeJavaSenior
+
 ===== LICENSE BEGIN =====
 1125188-26062015
 00001n4AiHxFKPDcveSm1jq6FcBqlN
