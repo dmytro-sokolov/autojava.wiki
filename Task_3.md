@@ -9,15 +9,19 @@ https://www.jetbrains.com/idea/download/
 Есть возможность на весь период обучения со мной пользоваться лицензионной IntelliJ IDEA 14.
 Сразу предупрежу, IDE с этой лицензией можно использовать только в образовательных целях.
 Пожалуйста, никому не передавай ключ и не используй нигде, кроме своего персонального компьютера/ноутбука.
+
 Для регистрации, в меню Help->Register.. введи эти данные:
+
 User name: BecomeJavaSenior
+
+<pre><code>
 ===== LICENSE BEGIN =====
 1125188-26062015
 00001n4AiHxFKPDcveSm1jq6FcBqlN
 mGwNZh703tt31PGYvE9TvBrib16cRG
 jMt2C6tDRW2IYIOmUqVNeg595lxfod
 ===== LICENSE END =====
-
+</code></pre>
 
 
 
