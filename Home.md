@@ -1,5 +1,5 @@
 Welcome to the autojava wiki!
 
-#Beginners
+#Beginner
 
-#Juniors - Middle
+#Junior - Middle
