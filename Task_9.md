@@ -46,5 +46,54 @@
 ##Ответ (en)
 
 ####Теория
+1. An array is a container object that holds a fixed number of values of a single type. The length of an array is established when the array is created. After creation, its length is fixed.
+
+2. A conditional statement is an expression that produces a true or false result. You can use that result as you see fit. To create the expression, you use the Boolean operators. To check if an expression is true and use its Boolean result, you can use the if operator. Its formula is:
+
+if(Condition) Statement;
+
+Also if a multiple choice algorithm is needed a switch case can be used.
+
+3. Java has 2 types of iteration loops:
+
+a. while and do...while
+The while statement continually executes a block of statements while a particular condition is true. Its syntax can be expressed as:
+<pre><code>
+while (expression) {
+     statement(s)
+}
+</code></pre>
+- for
+The for statement provides a compact way to iterate over a range of values.
+The general form of the for statement can be expressed as follows:
+<pre><code>
+for (initialization; termination;
+     increment) {
+    statement(s)
+}
+</code></pre>
+4. While programming we often write code that looks like the following:
+<pre><code>
+for (int i=0; i < array.length; i++) {
+    System.out.println("Element: " + array[i]);
+}
+</code></pre>
+The foreach syntax allows this common pattern to be written in a more natural and less syntactically noisy way:
+<pre><code>
+for (String element : array) {
+    System.out.println("Element: " + element);
+}
+</code></pre>
+5. The break statement terminates the labeled statement; it does not transfer the flow of control to the label. Control flow is transferred to the statement immediately following the labeled (terminated) statement.
+
+The continue statement skips the current iteration of a for, while , or do-while loop. The unlabeled form skips to the end of the innermost loop's body and evaluates the boolean expression that controls the loop.
+
+6. In the Java programming language, a multidimensional array is an array whose components are themselves arrays. For example:
+<pre><code>
+String[][] names = {
+            {"Mr. ", "Mrs. ", "Ms. "},
+            {"Smith", "Jones"}
+        };
+</code></pre>
 
 ####Практика
