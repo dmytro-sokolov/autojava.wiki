@@ -40,22 +40,22 @@ finally - ключевое слово для отметки начала бло�
 ####Теория
 1. An exception is an event, which occurs during the execution of a program, that disrupts the normal flow of the program's instructions.
 
-  2. There are 3 categories of Exceptions:
+2. There are 3 categories of Exceptions:
   - Checked exceptions - exception that occurs at the compile time, these are also called as compile time exceptions. These exceptions cannot simply be ignored at the time of compilation, the Programmer should take care of (handle) these exceptions.
   - Unchecked exemptions - occurs at the time of execution, these are also called as Runtime Exceptions, these include programming bugs, such as logic errors or improper use of an API
   - Errors - These are not exceptions at all, but problems that arise beyond the control of the user or the programmer. Errors are typically ignored in your code because you can rarely do anything about an error
 
-  3. The catch block is only executed if an exception is thrown in the try block. The finally block is executed always after the try(-catch) block, if an exception is thrown or not.
+3. The catch block is only executed if an exception is thrown in the try block. The finally block is executed always after the try(-catch) block, if an exception is thrown or not.
 
-  4. Cases, when finally is not being executed:
+4. Cases, when finally is not being executed:
  - if you call System.exit() the program exits immediately without finally being called.
  - a JVM Crash e.g. Segmentation Fault, will also prevent finally being called. i.e. the JVM stops immediately at this point and produces a crash report.
  - an infinite loop would also prevent a finally being called.
 
-  5.  A stack trace is a list of the method calls that the application was in the middle of when an Exception was thrown.
+5. A stack trace is a list of the method calls that the application was in the middle of when an Exception was thrown.
 
-  6. FileInputStream is meant for reading streams of raw bytes such as image data. For reading streams of characters, consider using FileReader.
+6. FileInputStream is meant for reading streams of raw bytes such as image data. For reading streams of characters, consider using FileReader.
 
-  7. FileOutputStream is meant for writing streams of raw bytes such as image data. For writing streams of characters, consider using FileWriter. It's an output stream for writing data to a File
+7. FileOutputStream is meant for writing streams of raw bytes such as image data. For writing streams of characters, consider using FileWriter. It's an output stream for writing data to a File
 
 ####Практика
