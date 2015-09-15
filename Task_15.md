@@ -33,14 +33,14 @@ http://docs.oracle.com/javase/7/docs/api/java/util/List.html
 
 2. What is an Interface
 
-- An interface is a reference type in Java, it is similar to class, it is a collection of abstract methods. A class implements an interface, thereby inheriting the abstract methods of the interface.Interface is different from a class in several ways, including:
+ - An interface is a reference type in Java, it is similar to class, it is a collection of abstract methods. A class implements an interface, thereby inheriting the abstract methods of the interface.Interface is different from a class in several ways, including:
 
- -You cannot instantiate an interface.
- -An interface does not contain any constructors.
- -All of the methods in an interface are abstract.
- -An interface cannot contain instance fields. The only fields that can appear in an interface must be declared both static and final.
- -An interface is not extended by a class; it is implemented by a class.
- -An interface can extend multiple interfaces.
+ * You cannot instantiate an interface.
+ * An interface does not contain any constructors.
+ * All of the methods in an interface are abstract.
+ * An interface cannot contain instance fields. The only fields that can appear in an interface must be declared both static and final.
+ * An interface is not extended by a class; it is implemented by a class.
+ * An interface can extend multiple interfaces.
 
 3. What is Collection Interface
 
@@ -66,10 +66,10 @@ http://docs.oracle.com/javase/7/docs/api/java/util/List.html
  - ArrayList and LinkedList both implements List interface and maintains insertion order. Both are non synchronized classes.
 There are some differences:
 
- a. ArrayList internally uses dynamic array to store the elements. LinkedList internally uses doubly linked list to store the elements.
- b. Manipulation with ArrayList is slow because it internally uses array. If any element is removed from the array, all the bits are shifted in memory. Manipulation with LinkedList is faster than ArrayList because it uses doubly linked list so no bit shifting is required in memory.
- c. ArrayList class can act as a list only because it implements List only. LinkedList class can act as a list and queue both because it implements List and Deque interfaces.
- d. ArrayList is better for storing and accessing data. LinkedList is better for manipulating data.
+ *  a. ArrayList internally uses dynamic array to store the elements. LinkedList internally uses doubly linked list to store the elements.
+ *  b. Manipulation with ArrayList is slow because it internally uses array. If any element is removed from the array, all the bits are shifted in memory. Manipulation with LinkedList is faster than ArrayList because it uses doubly linked list so no bit shifting is required in memory.
+ *  c. ArrayList class can act as a list only because it implements List only. LinkedList class can act as a list and queue both because it implements List and Deque interfaces.
+ *  d. ArrayList is better for storing and accessing data. LinkedList is better for manipulating data.
 
 8. Iterator & ListIterator.
 
