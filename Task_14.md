@@ -34,13 +34,13 @@ http://www.quizful.net/post/java-exceptions
 
 2. Difference between runtime exception and Error:
 
--Both Error and RuntimeException are unchecked exceptions, meaning that it indicate a flaw with the program, and usually should not be caught. for instance (NullPointerException, IndexOutOfBoundsException)
+ - Both Error and RuntimeException are unchecked exceptions, meaning that it indicate a flaw with the program, and usually should not be caught. for instance (NullPointerException, IndexOutOfBoundsException)
 
--The main difference between the two is that RuntimeException indicate there is a error with the program, and an Error is something that is fatal but out of the program's control. (OutOfMemorryError, ThreadDeath etc.) therefore subclassing an error is bad practice because an error is usually not something that could be fixed by your program at runtime.
+ - The main difference between the two is that RuntimeException indicate there is a error with the program, and an Error is something that is fatal but out of the program's control. (OutOfMemorryError, ThreadDeath etc.) therefore subclassing an error is bad practice because an error is usually not something that could be fixed by your program at runtime.
 
 3. Does an exception have a constructor with String parameter:
 
--You need to define the one taking a String in your class. Typically you use super(message) in your constructor to invoke your parent constructor. For example, like this:
+ - You need to define the one taking a String in your class. Typically you use super(message) in your constructor to invoke your parent constructor. For example, like this:
 <pre><code>
 public class MyException extends Exception {
     public MyException(String message) {
@@ -50,14 +50,14 @@ public class MyException extends Exception {
 </code></pre>
 4. Throws
 
--Throws clause in used to declare an exception in method declaration (signature).
+ - Throws clause in used to declare an exception in method declaration (signature).
 
 5. Throw
 
--Thow keyword is used to throw an exception explicitly inside method body to invoke an exception.
+ - Thow keyword is used to throw an exception explicitly inside method body to invoke an exception.
 
 6. Custom exceptions
 
--You should write your own exception classes if you need an exception type that isn't represented by those in the Java platform
+ - You should write your own exception classes if you need an exception type that isn't represented by those in the Java platform
 
 ####Практика
