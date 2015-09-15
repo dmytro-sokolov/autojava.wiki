@@ -27,6 +27,12 @@ http://docs.oracle.com/javase/7/docs/api/java/util/List.html
 ##Ответ (ru)
 
 ####Теория
+
+####Практика
+
+##Ответ (en)
+
+####Теория
 1. Collections
 
  - Collections are objects which group multiple elements into a single unit.
@@ -76,11 +82,5 @@ There are some differences:
  - The easiest way to cycle through elements in collection is to employ an iterator, which is an object that implements either the Iterator or the ListIterator interface.
 
  - Iterator enables you to cycle through a collection, obtaining or removing elements. ListIterator extends Iterator to allow bidirectional traversal of a list, and the modification of elements.
-
-####Практика
-
-##Ответ (en)
-
-####Теория
 
 ####Практика
