@@ -9,11 +9,12 @@ http://java-course.ru/begin/override-overload/
 Используй перегрузку (overload) метода printResult() для того чтобы можно было передавать ему в параметры значения разных типов.
 
 Использование объекта класса Calculator должно выглядеть так:
+<pre><code>
 Calculator calc = new Calculator();
 calc.printResult(calc.getSum(4, 6));
 calc.printResult(calc.getSquareRoot(25));
 calc.printResult(calc.getSinus(25));
-
+</code></pre>
 
 ##Ответ (ru)
 
