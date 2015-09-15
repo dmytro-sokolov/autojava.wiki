@@ -44,5 +44,19 @@ http://docs.oracle.com/javase/7/docs/api/java/lang/String.html
 ##Ответ (en)
 
 ####Теория
+1. Character set and encoding
+  A character set is a set of textual and graphic symbols, each of which is mapped to a set of nonnegative integers. When the Java program source file encoding doesn’t support Unicode, you can represent Unicode characters as escape sequences by using the notation \uXXXX, where XXXX is the character’s 16-bit representation in hexadecimal.
+  A character encoding maps a character set to units of a specific width and defines byte serialization and ordering rules. Many character sets have more than one encoding. For example, Java programs can represent Japanese character sets using the EUC-JP or Shift-JIS encodings, among others. Each encoding has rules for representing and serializing a character set.
+2. Strings
+  Strings, which are widely used in Java programming, are a sequence of characters. In the Java programming language, strings are objects.
+  The Java platform provides the String class to create and manipulate strings.
+
+3. Concatenation
+The String class includes a method for concatenating two strings:
+string1.concat(string2); 
+This returns a new string that is string1 with string2 added to it at the end.
+
+4. StringBuilder
+StringBuilder objects are like String objects, except that they can be modified. Internally, these objects are treated like variable-length arrays that contain a sequence of characters. At any point, the length and content of the sequence can be changed through method invocations.
 
 ####Практика
