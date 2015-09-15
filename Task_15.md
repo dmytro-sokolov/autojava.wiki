@@ -56,10 +56,10 @@ http://docs.oracle.com/javase/7/docs/api/java/util/List.html
 
 6. What is SortedSet Collection interface:
 
- - The SortedSet interface extends Set and declares the behavior of a set sorted in ascending order. In addition to the normal Set operations, the SortedSet interface provides operations for the following:
- -Range view — allows arbitrary range operations on the sorted set
- -Endpoints — returns the first or last element in the sorted set
- -Comparator access — returns the Comparator, if any, used to sort the set
+ * The SortedSet interface extends Set and declares the behavior of a set sorted in ascending order. In addition to the normal Set operations, the SortedSet interface provides operations for the following:
+ * Range view — allows arbitrary range operations on the sorted set
+ * Endpoints — returns the first or last element in the sorted set
+ * Comparator access — returns the Comparator, if any, used to sort the set
 
 7. ArrayList, LinkedList and difference between them:
 
