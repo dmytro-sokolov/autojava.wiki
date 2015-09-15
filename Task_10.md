@@ -8,7 +8,8 @@ https://docs.oracle.com/javase/tutorial/java/nutsandbolts/switch.html
 
 ####Практика
 <pre><code>
-С помощью switch реализовать выбор типа операции и ее выполнение. Входные данные считываются с консоли в виде: 
+С помощью switch реализовать выбор типа операции и ее выполнение. 
+Входные данные считываются с консоли в виде: 
 > operand1 
 > operation 
 > operand2
