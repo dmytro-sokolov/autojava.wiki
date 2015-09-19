@@ -11,7 +11,7 @@ https://notepad-plus-plus.org/download
 Установи JDK на свою операционную систему:
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
-Напиши программу которая будет выводить в консоль два слова: HelloWorld Java
+Напиши программу которая будет выводить в консоль слова: Hello World Java
 http://java67.blogspot.com/2013/03/helloworld-in-java-how-to-write-compile-example-tutorial.html
 
 Вот видео для лучшего понимания:
