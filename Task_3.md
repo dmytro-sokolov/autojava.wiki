@@ -65,29 +65,29 @@ There are mainly 2 basic types of data types:
  * Primitive
  * Non-primitive
 
-       Primitive types are also known as built-in data types. These types are predefined by the language. They are the following:
- * Byte. 
+Primitive types are also known as built-in data types. These types are predefined by the language. They are the following:
+* Byte. 
 Size: 8 bits. Range: -128 to 127
 Used in arrays where memory significantly matters.
- * Short.
+* Short.
 Size: 16 bits. Range -32,768 to 32767
 Used in large arrays to save memory space.
- * Int.
+* Int.
 Size: 32 bits. Range -2 billion to +2 billion(approximate)
 Default value is zero.
- * Long.
+* Long.
 Size: 64 bits. Range -9E18 to + 9E18(approximate)
 Is used if there's a need of a higher range than Int.
- * Float.
+* Float.
 Size: 32 bits. Range -3.4E38 to 3.4E38
 Is used to deal with larger array of floating point numbers to save the memory.
- * Double.
+* Double.
 Size: 64 bits. Range – 1.7E308 to 1.7E308
 It's the default data type/choice for decimal values.
- * Boolean.
+* Boolean.
 Represents 1 bit of information.
 There are only two possible values for Boolean data types – true or false. Is used mainly in condition checking.
- * Char.
+* Char.
 Single 16 bit Unicode character. Used to store a character.
 
 
