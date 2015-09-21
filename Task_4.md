@@ -11,7 +11,7 @@
 * Создай свой собственный тип данных для компьютеров (можешь назвать его Сomputer).
 * https://www.jetbrains.com/idea/help/creating-java-classes,-interfaces,-enumerations-and-annotations.html
 * https://www.youtube.com/watch?v=l4kegDTCFpg
-* Создай в нем поля (детали компьютера) и методы (действия, которые компьютер должен уметь осуществлять).
+* Создай в нем поля (детали компьютера).
 * Также в своем классе Сomputer используй метод toString из класса Object
 * Метод toString должен выводить в консоль значения всех полей класса Сomputer
 * Готовый код выложи на сервис  https://gist.github.com. В дальнейшем будем использовать его для просмотра твоего кода.
