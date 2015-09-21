@@ -60,7 +60,7 @@ http://www.ex.ua/16101925
 
 ####Теория
 
-* A variable in Java provides us with named storage that our programs can manipulate.     Each variable in Java has a specific type, which determines the size and the layout of the variable's memory, the range of value can be stored within that memory and the set of operations that can be applied to the variable.
+A variable in Java provides us with named storage that our programs can manipulate.     Each variable in Java has a specific type, which determines the size and the layout of the variable's memory, the range of value can be stored within that memory and the set of operations that can be applied to the variable.
 There are mainly 2 basic types of data types:
  * Primitive
  * Non-primitive
