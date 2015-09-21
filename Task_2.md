@@ -42,7 +42,7 @@ https://www.youtube.com/watch?v=ZxBL7teZnIE
 
 * What is JVM, what is it used for.
 
- * The Java Virtual machine (JVM) is the virtual machine that run the Java bytecodes. The JVM doesn't understand Java typo, that's why you compile your *.java files to obtain *.class files that contain the bytecodes understandable by the JVM
+ * The Java Virtual machine (JVM) is the virtual machine that run the Java bytecodes. The JVM doesn't understand Java typo, that's why you compile your .java files to obtain .class files that contain the bytecodes understandable by the JVM
 
 * What is JRE and what is JDK.
 
