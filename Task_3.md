@@ -25,7 +25,7 @@ jMt2C6tDRW2IYIOmUqVNeg595lxfod
 </code></pre>
 
 
-
+####Практика
 Используя переменные составить перечень комплектующих компьютера и вывести их значение в консоль IntelliJ IDEA.
 https://www.youtube.com/watch?v=gtQJXzi3Yns
 Реализовывай эту задачу с учетом информации из второй главы (Содержательные имена) книги Robert C. Martin “Clean Code”
