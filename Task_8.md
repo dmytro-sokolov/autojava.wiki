@@ -11,7 +11,7 @@ http://java-course.ru/begin/override-overload/
 Использование объекта класса Calculator должно выглядеть так:
 <pre><code>
 Calculator calc = new Calculator();
-calc.printResult(calc.getSum(3, 7));
+calc.printResult(calc.getSum(3,7));
 calc.printResult(calc.getSquareRoot(3));
 calc.printResult(calc.getSinus(7));
 </code></pre>
